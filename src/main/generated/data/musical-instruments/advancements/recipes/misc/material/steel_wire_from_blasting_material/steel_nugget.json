@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_material/steel_nugget": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "musical-instruments:material/steel_nugget"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:material/steel_wire_from_blasting_material/steel_nugget"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_material/steel_nugget",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:material/steel_wire_from_blasting_material/steel_nugget"
+    ]
+  },
+  "sends_telemetry_event": false
+}

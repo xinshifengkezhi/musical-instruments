@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "musical-instruments:block/material/pine_slab"
+    },
+    "type=double": {
+      "model": "musical-instruments:block/material/pine_planks"
+    },
+    "type=top": {
+      "model": "musical-instruments:block/material/pine_slab_top"
+    }
+  }
+}

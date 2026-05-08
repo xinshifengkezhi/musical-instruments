@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "musical-instruments:block/material/pine_sapling"
+  }
+}

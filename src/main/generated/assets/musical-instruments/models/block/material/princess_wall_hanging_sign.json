@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "musical-instruments:block/material/princess_wall_hanging_sign"
+  }
+}

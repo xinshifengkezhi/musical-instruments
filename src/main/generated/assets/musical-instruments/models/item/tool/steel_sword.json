@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "musical-instruments:item/tool/steel_sword"
+  }
+}

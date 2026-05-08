@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "musical-instruments:block/material/pine_planks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "bottom": "musical-instruments:block/material/princess_door_bottom",
+    "top": "musical-instruments:block/material/princess_door_top"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "musical-instruments:material/steel_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "musical-instruments:material/steel_ingot"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "musical-instruments:block/material/princess_planks",
+    "side": "musical-instruments:block/material/princess_planks",
+    "top": "musical-instruments:block/material/princess_planks"
+  }
+}

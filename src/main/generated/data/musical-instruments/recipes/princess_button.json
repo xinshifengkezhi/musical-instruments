@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "musical-instruments:material/princess_planks"
+    }
+  ],
+  "result": {
+    "item": "musical-instruments:material/princess_button"
+  }
+}

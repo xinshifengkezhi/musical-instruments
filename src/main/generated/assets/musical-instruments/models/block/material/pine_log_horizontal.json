@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "musical-instruments:block/material/pine_log_top",
+    "side": "musical-instruments:block/material/pine_log"
+  }
+}

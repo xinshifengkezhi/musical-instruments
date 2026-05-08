@@ -1,0 +1,6 @@
+// 1.20.1	2026-05-06T19:44:09.7927089	musical instruments/Tags for minecraft:block
+c9419b9e2f4c5763dbdd499352a661e13b00225e data\minecraft\tags\blocks\mineable\pickaxe.json
+8f4b56ef1d88bdd2abac2e0e712d0473a1838706 data\minecraft\tags\blocks\wooden_fences.json
+760362b583b23f3816a6de189c881d52e213a8ba data\minecraft\tags\blocks\logs_that_burn.json
+f84107026c042c347df5083dd7ca19f26bae1014 data\minecraft\tags\blocks\fence_gates.json
+c9419b9e2f4c5763dbdd499352a661e13b00225e data\minecraft\tags\blocks\needs_iron_tool.json

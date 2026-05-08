@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "musical-instruments:block/material/princess_planks"
+  }
+}

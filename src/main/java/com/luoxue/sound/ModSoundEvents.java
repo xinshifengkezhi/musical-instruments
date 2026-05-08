@@ -1,0 +1,17 @@
+package com.luoxue.sound;
+
+import com.luoxue.MusicalInstruments;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.sound.SoundEvent;
+import net.minecraft.util.Identifier;
+
+public class ModSoundEvents {
+
+    public static final SoundEvent LAST_REMOTE = register("last_remote");
+
+    private static SoundEvent register(String name){
+        Identifier id = new Identifier(MusicalInstruments.MOD_ID, name);
+        return Registry.register(Registries.SOUND_EVENT, id, SoundEvent.of(id));
+    }
+}

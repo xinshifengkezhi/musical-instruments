@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "musical-instruments:material/princess_planks",
+    "musical-instruments:material/princess_log",
+    "musical-instruments:material/princess_leaves",
+    "musical-instruments:material/pine_planks",
+    "musical-instruments:material/pine_leaves",
+    "musical-instruments:material/pine_log"
+  ]
+}

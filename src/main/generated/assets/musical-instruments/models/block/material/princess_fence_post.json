@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "musical-instruments:block/material/princess_planks"
+  }
+}

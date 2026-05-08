@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 40,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "musical-instruments:foods/raw_sunflower_seed"
+  },
+  "result": "musical-instruments:foods/ripe_sunflower_seed"
+}

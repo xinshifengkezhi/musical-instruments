@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "musical-instruments:material/steel_wire"
+    },
+    "X": {
+      "item": "musical-instruments:material/nylon"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "X#X",
+    "XXX"
+  ],
+  "result": {
+    "item": "musical-instruments:music_instruments/gu_zheng"
+  },
+  "show_notification": true
+}

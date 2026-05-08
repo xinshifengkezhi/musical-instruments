@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "steel_wire",
+  "ingredient": {
+    "item": "musical-instruments:material/steel_nugget"
+  },
+  "result": "musical-instruments:material/steel_wire"
+}

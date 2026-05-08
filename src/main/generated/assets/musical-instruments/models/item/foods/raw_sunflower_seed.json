@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "musical-instruments:item/foods/raw_sunflower_seed"
+  }
+}
